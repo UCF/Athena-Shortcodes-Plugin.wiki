@@ -111,8 +111,14 @@ Generates inner card text.
 Generates an inner card link.
 
 ### Attributes
-TODO
-
+| Shortcode Attribute | Name          | Description                                                                                                                                                                                                                                       | Default Value |
+|---------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
+| href                | Link   | URL for the link.                                                                                                                |               |
+| new_window          | New Window    | Open link in a new window                                                                                                                                                                                                                         | false         |
+| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                                                                                                                                       |               |
+| id                  | ID            | ID attribute for the element. Must be unique.                                                                                                                                                                                                      |               |
+| style               | Inline Styles | Any additional styles for the element.                                                                                                                                                                                                             |               |
+| data_toggle         | Data-Toggle   | Type of toggling functionality the link should have. Use the [modal-toggle], [collapse-toggle], [popover] or [tooltip] shortcodes to create toggles for those components instead of the [card-link] shortcode.<br><br>Valid options: <ul><li>button</li><li>dropdown</li></ul> |               |
 
 ---
 
