@@ -16,13 +16,17 @@ Generates a [badge](https://ucf.github.io/Athena-Framework/components/badge/).
 ## Examples
 
 `[badge]My badge text here[/badge]`
+
 ![](img/badge-1.png)
 
 `[badge class="badge-complementary"]My badge text here[/badge]`
+
 ![](img/badge-2.png)
 
 `[badge href="http://www.ucf.edu/" new_window="true"]My badge text here[/badge]`
+
 ![](img/badge-3.png)
 
 `[badge class="badge-inverse" style="color: purple;"]My badge text here[/badge]`
+
 ![](img/badge-4.png)
