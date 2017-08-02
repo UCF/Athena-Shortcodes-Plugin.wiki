@@ -21,6 +21,8 @@ Note that image caps and overlays are not yet fully supported.
 ## [card]
 Generates an outer card wrapper element.
 
+![](img/card-def.png)
+
 ### Attributes
 | Shortcode Attribute | Name          | Description                                                                                                                              | Default Value |
 |---------------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------|---------------|
@@ -33,6 +35,8 @@ Generates an outer card wrapper element.
 
 ## [card-header]
 Generates a card header.
+
+![](img/card-header-def.png)
 
 ### Attributes
 | Shortcode Attribute | Name                   | Description                                                                                                                                                                       | Default Value |
@@ -48,6 +52,8 @@ Generates a card header.
 ## [card-footer]
 Generates a card footer.
 
+![](img/card-footer-def.png)
+
 ### Attributes
 | Shortcode Attribute | Name          | Description                                                                                                 | Default Value |
 |---------------------|---------------|-------------------------------------------------------------------------------------------------------------|---------------|
@@ -61,6 +67,8 @@ Generates a card footer.
 ## [card-block]
 Generates an inner card block.
 
+![](img/card-block-def.png)
+
 ### Attributes
 | Shortcode Attribute | Name          | Description                                                                                                 | Default Value |
 |---------------------|---------------|-------------------------------------------------------------------------------------------------------------|---------------|
@@ -72,6 +80,8 @@ Generates an inner card block.
 
 ## [card-title]
 Generates an inner card title.
+
+![](img/card-title-def.png)
 
 ### Attributes
 | Shortcode Attribute | Name                   | Description                                                                                                                                                                       | Default Value |
@@ -86,6 +96,8 @@ Generates an inner card title.
 ## [card-subtitle]
 Generates an inner card subtitle.
 
+![](img/card-subtitle-def.png)
+
 ### Attributes
 | Shortcode Attribute | Name                   | Description                                                                                                                                                                       | Default Value |
 |---------------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
@@ -98,6 +110,8 @@ Generates an inner card subtitle.
 ## [card-text]
 Generates inner card text.
 
+![](img/card-text-def.png)
+
 ### Attributes
 | Shortcode Attribute | Name                   | Description                                                                                                                                                                       | Default Value |
 |---------------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
@@ -109,6 +123,8 @@ Generates inner card text.
 
 ## [card-link]
 Generates an inner card link.
+
+![](img/card-link-def.png)
 
 ### Attributes
 | Shortcode Attribute | Name          | Description                                                                                                                                                                                                                                       | Default Value |
