@@ -36,3 +36,9 @@ Generates a [badge](https://ucf.github.io/Athena-Framework/components/badge/).
 ![](img/badge-4.png)
 
 `[badge class="badge-inverse" style="color: purple;"]My badge text here[/badge]`
+
+---
+
+![](img/badge-5.png)
+
+`<h2>Example heading [badge]My badge text here[/badge]</h2>`
