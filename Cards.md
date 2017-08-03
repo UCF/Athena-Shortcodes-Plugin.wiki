@@ -183,7 +183,7 @@ To apply the CSS classes needed for image caps and overlays:
 
 ![](img/card-image-cap-def-1.png)
 
-2) An "Image Details" modal should appear.  If the "Advanced Options" toggle isn't already expanded, expand it by clicking it.  In the "Image CSS Class" field, add any relevant classes (separate with a single space; don't use commas).  When finished, click the "Update" button.
+2) An "Image Details" modal should appear.  If the "Advanced Options" toggle isn't already expanded, expand it by clicking it.  In the "Image CSS Class" field, add any relevant classes (separate with a single space; don't use commas).  Refer to the [Athena Framework documentation](https://ucf.github.io/Athena-Framework/components/card/#images-1) for available CSS classes (remember that you can also add any utility classes here as well; you're not limited to just the image cap and overlay classes).  When finished, click the "Update" button.
 
 ![](img/card-image-cap-def-2.png)
 
