@@ -1,4 +1,4 @@
-Advanced positioning and layout of post content is possible using shortcodes for [the Athena Framework's grid system](https://ucf.github.io/Athena-Framework/layout/grid/#grid-system).  Keep in mind that nested grid systems are not supported due to limitations with the WordPress Shortcode API.
+Advanced positioning and layout of post content is possible using shortcodes for [the Athena Framework's grid system](https://ucf.github.io/Athena-Framework/layout/grid/#grid-system).  Keep in mind that nested grids are not supported due to limitations with the WordPress Shortcode API.
 
 ## Jump To Section:
 - [\[container\]](#container)
