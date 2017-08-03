@@ -23,12 +23,12 @@ Generates an outer card wrapper element.
 ![](img/card-def.png)
 
 ### Attributes
-| Shortcode Attribute | Name          | Description                                                                                                                              | Default Value |
-|---------------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| element_type        | Element Type  | Specify the type of element to use for the card.<br><br>Valid options:<ul><li>div</li><li>figure</li><li>aside</li><li>section</li></ul> | div           |
-| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                              |               |
-| id                  | ID            | ID attribute for the element. Must be unique.                                                                                            |               |
-| style               | Inline Styles | Any additional styles for the element.                                                                                                   |               |
+| Shortcode Attribute | Name          | Description                                                                                                                              | Default Value            |
+|---------------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|
+| element_type        | Element Type  | Specify the type of element to use for the card.<br><br>Valid options:<ul><li>div</li><li>figure</li><li>aside</li><li>section</li></ul> | div                      |
+| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                              | `card` is always applied |
+| id                  | ID            | ID attribute for the element. Must be unique.                                                                                            |                          |
+| style               | Inline Styles | Any additional styles for the element.                                                                                                   |                          |
 
 ---
 
@@ -38,13 +38,13 @@ Generates a card header.
 ![](img/card-header-def.png)
 
 ### Attributes
-| Shortcode Attribute | Name                   | Description                                                                                                                                                                       | Default Value |
-|---------------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| element_type        | Element Type           | Specify the type of element to use for the card.<br><br>Valid options:<ul><li>div</li><li>header</li><li>h1</li><li>h2</li><li>h3</li><li>h4</li><li>h5</li><li>h6</li></ul>      | div           |
-| accordion_toggle    | Is an Accordion Toggle | If enabled, the card header will have role="tab" applied to it for accessibility purposes. Should only be enabled when the card header serves as a panel tab within an accordion. | false         |
-| class               | CSS Classes            | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                                                                       |               |
-| id                  | ID                     | ID attribute for the element. Must be unique.                                                                                                                                     |               |
-| style               | Inline Styles          | Any additional styles for the element.                                                                                                                                            |               |
+| Shortcode Attribute | Name                   | Description                                                                                                                                                                       | Default Value                   |
+|---------------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------|
+| element_type        | Element Type           | Specify the type of element to use for the card.<br><br>Valid options:<ul><li>div</li><li>header</li><li>h1</li><li>h2</li><li>h3</li><li>h4</li><li>h5</li><li>h6</li></ul>      | div                             |
+| accordion_toggle    | Is an Accordion Toggle | If enabled, the card header will have role="tab" applied to it for accessibility purposes. Should only be enabled when the card header serves as a panel tab within an accordion. | false                           |
+| class               | CSS Classes            | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                                                                       | `card-header` is always applied |
+| id                  | ID                     | ID attribute for the element. Must be unique.                                                                                                                                     |                                 |
+| style               | Inline Styles          | Any additional styles for the element.                                                                                                                                            |                                 |
 
 ---
 
@@ -54,12 +54,12 @@ Generates a card footer.
 ![](img/card-footer-def.png)
 
 ### Attributes
-| Shortcode Attribute | Name          | Description                                                                                                 | Default Value |
-|---------------------|---------------|-------------------------------------------------------------------------------------------------------------|---------------|
-| element_type        | Element Type  | Specify the type of element to use for the card.<br><br>Valid options:<ul><li>div</li><li>footer</li></ul>  | div           |
-| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes. |               |
-| id                  | ID            | ID attribute for the element. Must be unique.                                                               |               |
-| style               | Inline Styles | Any additional styles for the element.                                                                      |               |
+| Shortcode Attribute | Name          | Description                                                                                                 | Default Value                   |
+|---------------------|---------------|-------------------------------------------------------------------------------------------------------------|---------------------------------|
+| element_type        | Element Type  | Specify the type of element to use for the card.<br><br>Valid options:<ul><li>div</li><li>footer</li></ul>  | div                             |
+| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes. | `card-footer` is always applied |
+| id                  | ID            | ID attribute for the element. Must be unique.                                                               |                                 |
+| style               | Inline Styles | Any additional styles for the element.                                                                      |                                 |
 
 ---
 
@@ -69,11 +69,11 @@ Generates an inner card block.
 ![](img/card-block-def.png)
 
 ### Attributes
-| Shortcode Attribute | Name          | Description                                                                                                 | Default Value |
-|---------------------|---------------|-------------------------------------------------------------------------------------------------------------|---------------|
-| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes. |               |
-| id                  | ID            | ID attribute for the element. Must be unique.                                                               |               |
-| style               | Inline Styles | Any additional styles for the element.                                                                      |               |
+| Shortcode Attribute | Name          | Description                                                                                                 | Default Value                  |
+|---------------------|---------------|-------------------------------------------------------------------------------------------------------------|--------------------------------|
+| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes. | `card-block` is always applied |
+| id                  | ID            | ID attribute for the element. Must be unique.                                                               |                                |
+| style               | Inline Styles | Any additional styles for the element.                                                                      |                                |
 
 ---
 
@@ -83,12 +83,12 @@ Generates an inner card title.
 ![](img/card-title-def.png)
 
 ### Attributes
-| Shortcode Attribute | Name                   | Description                                                                                                                                                                       | Default Value |
-|---------------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| element_type        | Element Type           | Specify the type of element to use for the card title.<br><br>Valid options:<ul><li>div</li><li>span</li><li>h1</li><li>h2</li><li>h3</li><li>h4</li><li>h5</li><li>h6</li></ul>      | div           |
-| class               | CSS Classes            | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                                                                       |               |
-| id                  | ID                     | ID attribute for the element. Must be unique.                                                                                                                                     |               |
-| style               | Inline Styles          | Any additional styles for the element.                                                                                                                                            |               |
+| Shortcode Attribute | Name          | Description                                                                                                                                                                      | Default Value                  |
+|---------------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|
+| element_type        | Element Type  | Specify the type of element to use for the card title.<br><br>Valid options:<ul><li>div</li><li>span</li><li>h1</li><li>h2</li><li>h3</li><li>h4</li><li>h5</li><li>h6</li></ul> | div                            |
+| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                                                                      | `card-title` is always applied |
+| id                  | ID            | ID attribute for the element. Must be unique.                                                                                                                                    |                                |
+| style               | Inline Styles | Any additional styles for the element.                                                                                                                                           |                                |
 
 ---
 
@@ -98,11 +98,11 @@ Generates an inner card subtitle.
 ![](img/card-subtitle-def.png)
 
 ### Attributes
-| Shortcode Attribute | Name                   | Description                                                                                                                                                                       | Default Value |
-|---------------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| element_type        | Element Type           | Specify the type of element to use for the card subtitle.<br><br>Valid options:<ul><li>div</li><li>span</li><li>p</li></ul>      | div           |
-| class               | CSS Classes            | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                                                                       |               |
-| style               | Inline Styles          | Any additional styles for the element.                                                                                                                                            |               |
+| Shortcode Attribute | Name          | Description                                                                                                                 | Default Value                     |
+|---------------------|---------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------|
+| element_type        | Element Type  | Specify the type of element to use for the card subtitle.<br><br>Valid options:<ul><li>div</li><li>span</li><li>p</li></ul> | div                               |
+| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                 | `card-subtitle` is always applied |
+| style               | Inline Styles | Any additional styles for the element.                                                                                      |                                   |
 
 ---
 
@@ -112,11 +112,11 @@ Generates inner card text.
 ![](img/card-text-def.png)
 
 ### Attributes
-| Shortcode Attribute | Name                   | Description                                                                                                                                                                       | Default Value |
-|---------------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| element_type        | Element Type           | Specify the type of element to use for the card text.<br><br>Valid options:<ul><li>div</li><li>span</li><li>p</li></ul>      | div           |
-| class               | CSS Classes            | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                                                                       |               |
-| style               | Inline Styles          | Any additional styles for the element.                                                                                                                                            |               |
+| Shortcode Attribute | Name          | Description                                                                                                             | Default Value                 |
+|---------------------|---------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------------|
+| element_type        | Element Type  | Specify the type of element to use for the card text.<br><br>Valid options:<ul><li>div</li><li>span</li><li>p</li></ul> | div                           |
+| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.             | `card-text` is always applied |
+| style               | Inline Styles | Any additional styles for the element.                                                                                  |                               |
 
 ---
 
@@ -126,14 +126,14 @@ Generates an inner card link.
 ![](img/card-link-def.png)
 
 ### Attributes
-| Shortcode Attribute | Name          | Description                                                                                                                                                                                                                                       | Default Value |
-|---------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| href                | Link   | URL for the link.                                                                                                                |               |
-| new_window          | New Window    | Open link in a new window                                                                                                                                                                                                                         | false         |
-| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                                                                                                                                       |               |
-| id                  | ID            | ID attribute for the element. Must be unique.                                                                                                                                                                                                      |               |
-| style               | Inline Styles | Any additional styles for the element.                                                                                                                                                                                                             |               |
-| data_toggle         | Data-Toggle   | Type of toggling functionality the link should have. Use the [modal-toggle], [collapse-toggle], [popover] or [tooltip] shortcodes to create toggles for those components instead of the [card-link] shortcode.<br><br>Valid options: <ul><li>button</li><li>dropdown</li></ul> |               |
+| Shortcode Attribute | Name          | Description                                                                                                                                                                                                                                                                    | Default Value                 |
+|---------------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|
+| href                | Link          | URL for the link.                                                                                                                                                                                                                                                              |                               |
+| new_window          | New Window    | Open link in a new window                                                                                                                                                                                                                                                      | false                         |
+| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                                                                                                                                                                    | `card-link` is always applied |
+| id                  | ID            | ID attribute for the element. Must be unique.                                                                                                                                                                                                                                  |                               |
+| style               | Inline Styles | Any additional styles for the element.                                                                                                                                                                                                                                         |                               |
+| data_toggle         | Data-Toggle   | Type of toggling functionality the link should have. Use the [modal-toggle], [collapse-toggle], [popover] or [tooltip] shortcodes to create toggles for those components instead of the [card-link] shortcode.<br><br>Valid options: <ul><li>button</li><li>dropdown</li></ul> |                               |
 
 ---
 
@@ -141,11 +141,11 @@ Generates an inner card link.
 Wraps contents in a card group.
 
 ### Attributes
-| Shortcode Attribute | Name          | Description                                                                                                 | Default Value |
-|---------------------|---------------|-------------------------------------------------------------------------------------------------------------|---------------|
-| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes. |               |
-| id                  | ID            | ID attribute for the element. Must be unique.                                                               |               |
-| style               | Inline Styles | Any additional styles for the element.                                                                      |               |
+| Shortcode Attribute | Name          | Description                                                                                                 | Default Value                  |
+|---------------------|---------------|-------------------------------------------------------------------------------------------------------------|--------------------------------|
+| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes. | `card-group` is always applied |
+| id                  | ID            | ID attribute for the element. Must be unique.                                                               |                                |
+| style               | Inline Styles | Any additional styles for the element.                                                                      |                                |
 
 ---
 
@@ -153,11 +153,11 @@ Wraps contents in a card group.
 Wraps contents in a card deck.
 
 ### Attributes
-| Shortcode Attribute | Name          | Description                                                                                                 | Default Value |
-|---------------------|---------------|-------------------------------------------------------------------------------------------------------------|---------------|
-| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes. |               |
-| id                  | ID            | ID attribute for the element. Must be unique.                                                               |               |
-| style               | Inline Styles | Any additional styles for the element.                                                                      |               |
+| Shortcode Attribute | Name          | Description                                                                                                 | Default Value                 |
+|---------------------|---------------|-------------------------------------------------------------------------------------------------------------|-------------------------------|
+| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes. | `card-deck` is always applied |
+| id                  | ID            | ID attribute for the element. Must be unique.                                                               |                               |
+| style               | Inline Styles | Any additional styles for the element.                                                                      |                               |
 
 ---
 
@@ -165,11 +165,11 @@ Wraps contents in a card deck.
 Generates a wrapper element for a set of card columns.
 
 ### Attributes
-| Shortcode Attribute | Name          | Description                                                                                                 | Default Value |
-|---------------------|---------------|-------------------------------------------------------------------------------------------------------------|---------------|
-| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes. |               |
-| id                  | ID            | ID attribute for the element. Must be unique.                                                               |               |
-| style               | Inline Styles | Any additional styles for the element.                                                                      |               |
+| Shortcode Attribute | Name          | Description                                                                                                 | Default Value                    |
+|---------------------|---------------|-------------------------------------------------------------------------------------------------------------|----------------------------------|
+| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes. | `card-columns` is always applied |
+| id                  | ID            | ID attribute for the element. Must be unique.                                                               |                                  |
+| style               | Inline Styles | Any additional styles for the element.                                                                      |                                  |
 
 ---
 
