@@ -1,9 +1,7 @@
-## Shortcodes
-
-### [close]
+## [close]
 Generates a [close button](https://ucf.github.io/Athena-Framework/utilities/close-icon/).
 
-#### Attributes
+### Attributes
 
 | Shortcode Attribute | Name          | Description                                                                                                                              | Default Value              |
 |---------------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|
