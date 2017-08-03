@@ -185,6 +185,7 @@ To apply the CSS classes needed for image caps and overlays:
 
 2) An "Image Details" modal should appear.  If the "Advanced Options" toggle isn't already expanded, expand it by clicking it.  In the "Image CSS Class" field, add any relevant classes (separate with a single space; don't use commas).  When finished, click the "Update" button.
 
+![](img/card-image-cap-def-2.png)
 
 Note that image caps and overlays using `<picture>` or `<video>` media backgrounds are not yet supported within the WYSIWYG editor.
 
