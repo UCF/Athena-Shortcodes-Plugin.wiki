@@ -1,7 +1,5 @@
 Because there are so many unique combinations of card styles and options, most of the individual supporting classes that make up [Athena's cards](https://ucf.github.io/Athena-Framework/components/card/) are translated into individual shortcodes.
 
-Note that image caps and overlays are not yet fully supported.
-
 ## Jump To Section:
 - [\[card\]](#card)
 - [\[card-header\]](#card-header)
@@ -14,6 +12,7 @@ Note that image caps and overlays are not yet fully supported.
 - [\[card-group\]](#card-group)
 - [\[card-deck\]](#card-deck)
 - [\[card-columns\]](#card-columns)
+- [Image caps and overlays](#image-caps-and-overlays)
 - [Examples](#examples)
 
 ---
@@ -171,6 +170,24 @@ Generates a wrapper element for a set of card columns.
 | class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes. |               |
 | id                  | ID            | ID attribute for the element. Must be unique.                                                               |               |
 | style               | Inline Styles | Any additional styles for the element.                                                                      |               |
+
+---
+
+## Image Caps and Overlays
+
+Currently, there are no unique shortcodes for inserting image caps or overlays within a card.  However, you can use WordPress's provided media insertion and editing tools to add an image and assign the appropriate CSS classes.
+
+To apply the CSS classes needed for image caps and overlays:
+
+![](img/card-image-cap-def-1.png)
+
+1) After inserting the image into the page normally, click the image; a bubble should appear above it with some editing options.  Click the pencil icon ("Edit").
+
+![](img/card-image-cap-def-2.png)
+
+2) An "Image Details" modal should appear.  If the "Advanced Options" toggle isn't already expanded, expand it by clicking it.  In the "Image CSS Class" field, add any relevant classes (separate with a single space; don't use commas).  When finished, click the "Update" button.
+
+Note that image caps and overlays using `<picture>` or `<video>` media backgrounds are not yet supported within the WYSIWYG editor.
 
 ---
 
