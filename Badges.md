@@ -1,9 +1,7 @@
-## Shortcodes
-
-### [badge]
+## [badge]
 Generates a [badge](https://ucf.github.io/Athena-Framework/components/badge/).
 
-#### Attributes
+### Attributes
 
 | Shortcode Attribute | Name          | Description                                                                                                 | Default Value                                                                          |
 |---------------------|---------------|-------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
