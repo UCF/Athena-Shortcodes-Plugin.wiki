@@ -12,7 +12,8 @@ Because there are so many unique combinations of card styles and options, most o
 - [\[card-group\]](#card-group)
 - [\[card-deck\]](#card-deck)
 - [\[card-columns\]](#card-columns)
-- [Image caps and overlays](#image-caps-and-overlays)
+- [Image caps](#image-caps)
+- [Image overlays](#image-overlays)
 - [Examples](#examples)
 
 ---
