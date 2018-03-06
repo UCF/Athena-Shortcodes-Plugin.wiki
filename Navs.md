@@ -39,14 +39,15 @@ Generates a nav item.  Depending on the "element_type" attribute selected for th
 Generates a nav link.
 
 ### Attributes
-| Shortcode Attribute | Name          | Description                                                                                                                        | Default Value                 |
-|---------------------|---------------|------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|
-| href                | Nav Link      | URL for the link.                                                                                                                  |                               |
-| new_window          | New Window    | Open link in a new window                                                                                                          | false                         |
-| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                        | `nav-link` is always applied |
-| id                  | ID            | ID attribute for the element. Must be unique.                                                                                      |                               |
-| style               | Inline Styles | Any additional styles for the element.                                                                                             |                               |
-| data_toggle         | Data-Toggle   | Type of toggling functionality the nav link should have.<br><br>Valid options: <ul><li>pill</li><li>tab</li><li>dropdown</li></ul> |                               |
+| Shortcode Attribute | Name                           | Description                                                                                                                        | Default Value                |
+|---------------------|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------|------------------------------|
+| href                | Nav Link                       | URL for the link.                                                                                                                  |                              |
+| rel                 | Link object relationship (rel) | The relationship between the link and target object. Separate each link type with a single space.                                  |                              |
+| new_window          | New Window                     | Open link in a new window                                                                                                          | false                        |
+| class               | CSS Classes                    | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                        | `nav-link` is always applied |
+| id                  | ID                             | ID attribute for the element. Must be unique.                                                                                      |                              |
+| style               | Inline Styles                  | Any additional styles for the element.                                                                                             |                              |
+| data_toggle         | Data-Toggle                    | Type of toggling functionality the nav link should have.<br><br>Valid options: <ul><li>pill</li><li>tab</li><li>dropdown</li></ul> |                              |
 
 ---
 
