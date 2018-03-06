@@ -14,4 +14,8 @@ Generates a basic link.  It exists as a means of working around WordPress's buil
 
 ## Examples
 
-TODO
+```
+[block-link href="https://www.ucf.edu/"]
+Your content here...
+[/block-link]
+```

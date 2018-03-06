@@ -188,7 +188,7 @@ To apply the CSS classes needed for image caps and overlays:
 
 ![](img/card-image-cap-def-2.png)
 
-Note that image caps and overlays using `<picture>` or `<video>` media backgrounds are not yet supported within the WYSIWYG editor.
+Note that image caps and overlays using `<picture>` media backgrounds are not yet supported within the WYSIWYG editor.
 
 ---
 

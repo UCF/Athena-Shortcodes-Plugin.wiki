@@ -38,4 +38,28 @@ Creates a media background. An immediate child image or video within the shortco
 
 ## Examples
 
-TODO
+### With an image
+```
+[media-background-container]
+[media-background]
+<img src="..." alt="..." id="...">
+[/media-background]
+Your content here
+[/media-background-container]
+```
+
+### With a video
+```
+[media-background-container]
+[media-background]
+<video>
+<source src="...">
+</video>
+[/media-background]
+Your content here
+[/media-background-container]
+```
+
+Note that YouTube and other video service embeds will not work as media backgrounds; the video must be included using the `<video>` element (generally you'd do this by uploading and inserting the video into the page via the media library.)
+
+You do not need to add extra classes or attributes to the `<img>` or `<video>` elements added within the `[media-background]` shortcode; the classes, ID and styles you specify in the shortcode, as well as any other necessary attributes for semantics and accessibility, will be applied to the inner element automatically.
