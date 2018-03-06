@@ -12,9 +12,9 @@ Because there are so many unique combinations of card styles and options, most o
 - [\[card-group\]](#card-group)
 - [\[card-deck\]](#card-deck)
 - [\[card-columns\]](#card-columns)
+- [Examples](#examples)
 - [Image caps](#image-caps)
 - [Image overlays](#image-overlays)
-- [Examples](#examples)
 
 ---
 
@@ -175,6 +175,36 @@ Generates a wrapper element for a set of card columns.
 
 ---
 
+## Examples
+
+![](img/card-1.png)
+
+```
+[card class="text-center w-50"]
+[card-header]Featured[/card-header]
+[card-block]
+[card-title element_type="h3"]Special title treatment[/card-title]
+[card-subtitle class="h5 mb-3"]And a fancy subtitle[/card-subtitle]
+[card-text class="mb-3"]With supporting text below as a natural lead-in to additional content.[/card-text]
+[card-link href="..."]Some link[/card-link]
+[card-link href="..."]Another link[/card-link]
+[/card-block]
+[card-footer]2 days ago[/card-footer]
+[/card]
+```
+
+![](img/card-2.png)
+
+```
+[card class="text-center w-50"]
+[card-block]
+I'm a simple card example!
+[/card-block]
+[/card]
+```
+
+---
+
 ## Image Caps
 
 Currently, there are no unique shortcodes for inserting image caps within a card.  However, you can use WordPress's provided media insertion and editing tools to add an image and assign the appropriate CSS classes.
@@ -211,9 +241,3 @@ Your card content here...
 ```
 
 Note that image overlays using `<picture>` media backgrounds are not yet supported within the WYSIWYG editor.
-
----
-
-## Examples
-
-TODO
