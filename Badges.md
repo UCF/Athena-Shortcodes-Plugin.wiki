@@ -3,13 +3,14 @@ Generates a [badge](https://ucf.github.io/Athena-Framework/components/badge/).
 
 ### Attributes
 
-| Shortcode Attribute | Name          | Description                                                                                                 | Default Value                                                                          |
-|---------------------|---------------|-------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
-| href                | Badge Link    | URL for the badge.  If provided, the badge will be rendered as a link.                                      |                                                                                        |
-| new_window          | New Window    | Open link in a new window (if the badge is displayed as a link)                                             | false                                                                                  |
-| class               | CSS Classes   | Separate each class with a single space. Refer to the Athena Framework documentation for available classes. | `badge` is always applied; `badge-primary` is added if no other classes are provided |
-| id                  | ID            | ID attribute for the badge. Must be unique.                                                                 |                                                                                        |
-| style               | Inline Styles | Any additional styles for the badge.                                                                        |                                                                                        |
+| Shortcode Attribute | Name                           | Description                                                                                                                             | Default Value                                                                        |
+|---------------------|--------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| href                | Badge Link                     | URL for the badge.  If provided, the badge will be rendered as a link.                                                                  |                                                                                      |
+| rel                 | Link object relationship (rel) | Open link in a new window (if the badge is displayed as a link)                                                                         | false                                                                                |
+| new_window          | New Window                     | The relationship between the link and target object (if the badge is displayed as a link). Separate each link type with a single space. |                                                                                      |
+| class               | CSS Classes                    | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                             | `badge` is always applied; `badge-primary` is added if no other classes are provided |
+| id                  | ID                             | ID attribute for the badge. Must be unique.                                                                                             |                                                                                      |
+| style               | Inline Styles                  | Any additional styles for the badge.                                                                                                    |                                                                                      |
 
 ## Examples
 
