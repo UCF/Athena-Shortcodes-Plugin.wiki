@@ -174,11 +174,11 @@ Generates a wrapper element for a set of card columns.
 
 ---
 
-## Image Caps and Overlays
+## Image Caps
 
-Currently, there are no unique shortcodes for inserting image caps or overlays within a card.  However, you can use WordPress's provided media insertion and editing tools to add an image and assign the appropriate CSS classes.
+Currently, there are no unique shortcodes for inserting image caps within a card.  However, you can use WordPress's provided media insertion and editing tools to add an image and assign the appropriate CSS classes.
 
-To apply the CSS classes needed for image caps and overlays:
+To apply the CSS classes needed for image caps:
 
 1) After inserting the image into the page normally, click the image; a bubble should appear above it with some editing options.  Click the pencil icon ("Edit").
 
@@ -188,7 +188,28 @@ To apply the CSS classes needed for image caps and overlays:
 
 ![](img/card-image-cap-def-2.png)
 
-Note that image caps and overlays using `<picture>` media backgrounds are not yet supported within the WYSIWYG editor.
+Note that image caps using `<picture>` elements are not yet supported within the WYSIWYG editor.
+
+---
+
+## Image Overlays
+
+Card image overlays can be accomplished using the [[\[media-background\] shortcode|Media Backgrounds]] and an extra class override on the outer `[card]` shortcode.
+
+### Example (with image):
+
+```
+[card class="media-background-container"]
+[media-background]
+<img src="..." alt="...">
+[/media-background]
+[card-block]
+Your card content here...
+[/card-block]
+[/card]
+```
+
+Note that image overlays using `<picture>` media backgrounds are not yet supported within the WYSIWYG editor.
 
 ---
 
