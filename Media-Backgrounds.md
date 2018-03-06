@@ -23,7 +23,7 @@ Creates a media background container.
 ---
 
 ## [media-background]
-Creates a media background. An immediate child image or video is auto-detected and used as the media background.
+Creates a media background. An immediate child image or video within the shortcode is auto-detected and used as the media background.
 
 ### Attributes
 | Shortcode Attribute | Name            | Description                                                                                                                                                                                                                                               | Default Value    |
