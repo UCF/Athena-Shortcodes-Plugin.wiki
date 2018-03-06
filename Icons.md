@@ -12,4 +12,8 @@ Note that neither this plugin nor the Athena Framework provide an icon set; this
 
 ## Examples
 
-TODO
+### Font Awesome icons (version 4.x)
+
+`[icon class="fa fa-chevron-right"]`
+
+`[icon class="fa fa-chevron-right text-primary"]`
