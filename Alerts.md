@@ -16,7 +16,7 @@ Generates an [alert](https://ucf.github.io/Athena-Framework/components/alerts/).
 | class               | CSS Classes                    | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                             | `alert` is always applied. |
 | id                  | ID                             | ID attribute for the alert. Must be unique.                                                                                             |                                                                                      |
 | style               | Inline Styles                  | Any additional styles for the alert.                                                                                                    |                                                                                      |
-| role_alert               | Role="alert"                  | Set to false by default for using Alerts decoratively. Setting this to true will add the semantic `role="alert"` attribute to the alert wrapper element.  | false                                                                                   |
+| role_alert               | Enable Semantic Role                  | Set to false by default for using Alerts decoratively. Setting this to true will add the semantic `role="alert"` attribute to the alert wrapper element.  | false                                                                                   |
 
 ---
 
