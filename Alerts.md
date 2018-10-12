@@ -44,9 +44,9 @@ Generates a new link styled as an Athena [alert link](https://ucf.github.io/Athe
 | href                  | Link                             | URL for the link.                                                                                             |                                                                                      |
 | rel                 | Link object relationship (rel) | The relationship between the link and target object. Separate each link type with a single space.                                                                                                                                                                              |                               |
 | new_window          | New Window                     | Open link in a new window                                                                                                                                                                                                                                                      | false                         |
-| class               | CSS Classes                    | Separate each class with a single space.                    | `alert-heading` is always applied. |
-| id                  | ID                             | ID attribute for the alert heading. Must be unique.                                                                                             |                                                                                      |
-| style               | Inline Styles                  | Any additional styles for the alert heading.                                                                                                    |                                                                                      |
+| class               | CSS Classes                    | Separate each class with a single space.                    |       |
+| id                  | ID                             | ID attribute for the alert link. Must be unique.                                                                                             |                                                                                      |
+| style               | Inline Styles                  | Any additional styles for the alert link.                                                                                                    |                                                                                      |
 
 ---
 
