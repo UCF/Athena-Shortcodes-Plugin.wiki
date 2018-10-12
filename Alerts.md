@@ -2,6 +2,7 @@
 - [\[alert\]](#nav)
 - [\[alert-heading\]](#alert-heading)
 - [\[alert-link\]](#alert-link)
+- [examples](#examples)
 
 ---
 
@@ -51,33 +52,4 @@ Generates a new link styled as an Athena [alert link](https://ucf.github.io/Athe
 
 ## Examples
 
-![](img/alert-success.png)
 
-`[alert class="alert-success"]<strong>Well done!</strong> You successfully read this important alert message.[/alert]`
-
-![](img/alert-info.png)
-
-```
-[alert class="alert-info"]
-[alert-heading element_type="h4"]Heads up![/alert-heading]
-This alert needs your attention, but it's not super important.
-[/alert]
-```
-
-![](img/alert-warning.png)
-
-```
-[alert class="alert-warning"]
-<strong>Warning!</strong>
-Better check yourself, you're not looking too good. [alert-link href="https://www.ucf.edu/" new_window="true"]Try Again[/alert-link]
-[/alert]
-```
-
-![](img/alert-danger.png)
-
-```
-[alert class="alert-danger" role_alert="true"]
-[alert-heading element_type="h2"]Oh snap![/alert-heading]
-Change a few things up and try submitting again.
-[/alert]
-```
