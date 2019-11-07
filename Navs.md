@@ -1,5 +1,3 @@
-TODO description
-
 ## Jump To Section:
 - [\[nav\]](#nav)
 - [\[nav-item\]](#nav-item)
@@ -52,21 +50,56 @@ Generates a nav link.
 ---
 
 ## [tab-content]
-TODO
+Generates a wrapper for tab panes.
 
 ### Attributes
-TODO
+| Shortcode Attribute | Name                           | Description                                                                                                                        | Default Value                |
+|---------------------|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------|------------------------------|
+| class               | CSS Classes                    | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                        | `tab-content` is always applied |
+| style               | Inline Styles                  | Any additional styles for the element.                                                                                             |                              |
+
 
 ---
 
 ## [tab-pane]
-TODO
+Generates a single tab pane.
 
 ### Attributes
-TODO
+| Shortcode Attribute | Name                           | Description                                                                                                                        | Default Value                |
+|---------------------|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------|------------------------------|
+| class               | CSS Classes                    | Separate each class with a single space. Refer to the Athena Framework documentation for available classes.                        | `tab-pane` is always applied |
+| id                  | ID                             | ID attribute for the element. Must be unique.                                                                                      |                              |
+| labelledby          | Labelled By (ARIA)             | ID of an element that provides label or title text for the tab pane. In most cases, this value should be the ID of the pane\'s corresponding [nav-link]. *Required for accessibility purposes.*                                                                                            |                              |
+| style               | Inline Styles                  | Any additional styles for the element. |                              |
+
 
 ---
 
 ## Examples
 
+### Basic navs
 TODO
+
+### Dynamic tabbed interfaces
+
+![](img/nav-dynamic-tab-interface.gif)
+
+```html
+[nav class="nav-tabs" tablist="true"]
+[nav-item][nav-link id="tab-a" class="active" data_toggle="tab" href="#tab-pane-a"]Tab A[/nav-link][/nav-item]
+[nav-item][nav-link id="tab-b" data_toggle="tab" href="#tab-pane-b"]Tab B[/nav-link][/nav-item]
+[nav-item][nav-link id="tab-c" data_toggle="tab" href="#tab-pane-c"]Tab C[/nav-link][/nav-item]
+[/nav]
+
+[tab-content]
+[tab-pane labelledby="tab-a" id="tab-pane-a" class="fade show active"]
+Tab pane A
+[/tab-pane]
+[tab-pane labelledby="tab-b" class="fade" id="tab-pane-b"]
+Tab pane B
+[/tab-pane]
+[tab-pane labelledby="tab-c" class="fade" id="tab-pane-c"]
+Tab pane C
+[/tab-pane]
+[/tab-content]
+```
